@@ -2,7 +2,14 @@ The following content provides information to help users troubleshoot issues wit
 
 ## Contents
 
+* [Matching IVDT was not Found](#matching-ivdt-was-not-found)
 * [Application Log](#application-log)
+
+## Matching IVDT was not Found
+
+When loading plans, it may be the case that the tool cannot identify which IVDT was used for the plan.  When this occurs, the tool will search for all available imaging equipment archives and display a selection dialog box allowing the user to choose one.  __For the purposes of DICOM export it does not matter which IVDT is selected.__
+
+If the tool cannot find any imaging equipment archives, an error will be displayed stating _An IVDT was not found for UID_, followed by the imaging equipment UID specified for the plan.  If this occurs, copy an imaging equipment archive (just the files, not the folder structure) into the patient archive directory and try again.
 
 ## Application Log
 
