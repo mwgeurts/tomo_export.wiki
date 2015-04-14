@@ -1,5 +1,7 @@
 The TomoTherapy® Patient Archive DICOM Export Tool reads in a patient archive and allows the user to view and export approved treatments plans to DICOM CT, RTstruct, and RT Dose files for archival in PACS systems. 
 
+This can be helpful when looking to review prior treatment information for completed patients where typically users are required to restore the archive onto an existing treatment planning system (potentially restoring the machine archive as well).  This tool currently supports TomoHelical version 3.0 and later patient archives.
+
 ## Guided Tour
 
 The following wiki pages contain additional information about this application.  Additional documentation can be found within the source code.
