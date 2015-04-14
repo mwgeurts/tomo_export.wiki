@@ -1,0 +1,32 @@
+The following sections provide instructions on installing, configuring, and running the TomoTherapy Patient Archive DICOM Export Tool.
+
+## Contents
+
+* [Installation](#installation)
+* [Compatibility](#compatibility)
+* [Global Variables](#global-variables)
+* [Reference Data](#reference-data)
+* [Application Use](#application-use)
+
+## Installation
+
+To install the most recent release of this application using MATLAB apps, download [TomoTherapy Patient Archive DICOM Export.mlappinstall](https://github.com/mwgeurts/tomo_export/archive/master.zip) from this repository, then open MATLAB, select the __Apps__ tab, and click __Install App__.  In the Install App dialog box, browse to the downloaded file and then click __Open__.  Finally, in the App Installer dialog box click __Install__ or __Reinstall__.  If using git, execute the following command.
+
+```
+git clone --recursive https://github.com/mwgeurts/tomo_export
+```
+
+## Compatibility
+
+Refer to the [[Software Compatibility]] wiki page for more information on Operating System and MATLAB version compatibility.
+
+## Global Variables
+
+Global configuration variables such as default path and initial image viewer settings can be modified by changing the values in `TomoExport_OpeningFcn()` prior to execution.  Each global variable is stored in the `handles` guidata structure.  A full list of variables is provided in the following table.
+
+| Global&nbsp;Variable | Default&nbsp;Value | Description |
+|-----------------|---------------|-------------|
+| path | `userpath()` | The initial path to search when browsing for input files.  This path will automatically be set to the location of the most recent loaded file during application execution. |
+| tcsview | T | Default image orientation to display. Can be set to T (Transverse), C (Coronal), or S (Sagittal) |
+| alpha | 40% | Default dose transparency. |
+| unit | 0 | Unit test flag. This will be set to 1 if the application is being run as part of unit testing (see `UnitTestHarness` for more information) |
