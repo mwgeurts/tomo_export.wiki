@@ -25,7 +25,7 @@ Global configuration variables such as default path and initial image viewer set
 
 | Global&nbsp;Variable | Default&nbsp;Value | Description |
 |-----------------|---------------|-------------|
-| descriptionPrefix | 'TomoTherapy Plan: ' | Prefix for study description tag in written DICOM files. This prefix will be appended with the plan name. |
+| descriptionPrefix | TomoTherapy&nbsp;Plan:  | Prefix for study description tag in written DICOM files. This prefix will be appended with the plan name. |
 | path | `userpath()` | The initial path to search when browsing for input files.  This path will automatically be set to the location of the most recent loaded file during application execution. |
 | tcsview | T | Default image orientation to display. Can be set to T (Transverse), C (Coronal), or S (Sagittal) |
 | alpha | 40% | Default dose transparency. |
