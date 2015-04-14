@@ -1,3 +1,5 @@
+The following tables list all DICOM header tags specified by the various DICOM files exported by this tool and the contents of the file.
+
 ## Contents
 
 * [DICOM RT Dose Image](#dicom-rt-dose-image)
@@ -24,13 +26,13 @@
 | 0008,0070 | [LO] Manufacturer | MATLAB `version` |
 | 0008,1090 | [LO] Manufacturer’s Model Name | WriteDICOMDose |
 | 0018,1020 | [LO] Software Version | WriteDICOMDose (1.0) `version` | 
-| 0008,103E | [LO] Series Description | Same series description as CT |
+| 0008,103E | [LO] Series Description | TomoTherapy Plan: `plan name` |
 | 0008,1140 | [SQ] Referenced Image Sequence | Class and instance UIDs of CT |
-| 0010,0010 | [PN] Patient’s Name | Name from CT or patient archive |
-| 0010,0020 | [LO] Patient ID | ID from CT or patient archive |
-| 0010,0030 | [DA] Patient’s Birth Date | Birth date from CT or patient archive |
-| 0010,0040 | [CS] Patient’s Sex | Sex from CT or patient archive |
-| 0010,1010 | [AS] Patient’s Age | Age from CT or patient archive |
+| 0010,0010 | [PN] Patient’s Name | Name from patient archive |
+| 0010,0020 | [LO] Patient ID | ID from patient archive |
+| 0010,0030 | [DA] Patient’s Birth Date | Birth date from patient archive |
+| 0010,0040 | [CS] Patient’s Sex | Sex from patient archive |
+| 0010,1010 | [AS] Patient’s Age | Age from patient archive |
 | 0018,0050 | [DS] Slice Thickness | IEC-Y thickness, in mm |
 | 0020,000D | [UI] Study Instance UID | Study UID of CT |
 | 0020,000E | [UI] Series Instance UID | Series UID of CT |
