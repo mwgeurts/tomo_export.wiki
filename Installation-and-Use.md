@@ -29,7 +29,7 @@ Global configuration variables such as default path and initial image viewer set
 | path | `userpath()` | The initial path to search when browsing for input files.  This path will automatically be set to the location of the most recent loaded file during application execution. |
 | tcsview | T | Default image orientation to display. Can be set to T (Transverse), C (Coronal), or S (Sagittal) |
 | alpha | 40% | Default dose transparency. |
-| unit | 0 | Unit test flag. This will be set to 1 if the application is being run as part of unit testing (see `UnitTestHarness` for more information) |
+| unit | 0 | Unit test flag. This will be set to 1 if the application is being run as part of unit testing (see `UnitTest` for more information) |
 
 ## Application Use
 
