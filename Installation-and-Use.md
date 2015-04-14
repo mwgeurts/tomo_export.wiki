@@ -5,7 +5,6 @@ The following sections provide instructions on installing, configuring, and runn
 * [Installation](#installation)
 * [Compatibility](#compatibility)
 * [Global Variables](#global-variables)
-* [Reference Data](#reference-data)
 * [Application Use](#application-use)
 
 ## Installation
@@ -30,3 +29,9 @@ Global configuration variables such as default path and initial image viewer set
 | tcsview | T | Default image orientation to display. Can be set to T (Transverse), C (Coronal), or S (Sagittal) |
 | alpha | 40% | Default dose transparency. |
 | unit | 0 | Unit test flag. This will be set to 1 if the application is being run as part of unit testing (see `UnitTestHarness` for more information) |
+
+## Application Use
+
+To launch the TomoTherapy Patient Archive DICOM Export Tool, open MATLAB and select the tool from the Apps menu or navigate to the installed directory and execute `TomoExport`.  The tool will launch a graphical user interface as shown below:
+
+![](https://github.com/mwgeurts/tomo_export/blob/master/gui.png)
