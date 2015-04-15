@@ -8,7 +8,7 @@ The following sections describe the file formats, MATLAB releases and toolboxes,
 
 ## Patient Archives
 
-| Database Version | v.1.0 | v1.0.1 |
+| Database Version | v.1.0 | v1.0.4 |
 |----------------|-------|--------|
 | 2 | Not Supported | Validated |
 | 6 | Not Supported | Validated |
