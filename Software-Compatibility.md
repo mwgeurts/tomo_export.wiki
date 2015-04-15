@@ -8,12 +8,13 @@ The following sections describe the file formats, MATLAB releases and toolboxes,
 
 ## Patient Archives
 
-| Version Tested | v.1.0 |
-|----------------|-------|
-| 2.0.2.7 | Not Supported |
-| 3.1.1.3 | Validated |
-| 4.2.1.2 | Validated |
-| 5.0.2.26 | Validated |
+| Version Tested | v.1.0 | v1.0.1 |
+|----------------|-------|--------|
+| 2 | Not Supported | Validated |
+| 2.0.2.7 | Not Supported | Validated |
+| 3.1.1.3 | Validated | Validated |
+| 4.2.1.2 | Validated | Validated |
+| 5.0.2.26 | Validated | Validated |
 
 ## MATLAB Toolboxes
 
