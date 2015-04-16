@@ -64,7 +64,7 @@ To determine which requirements apply to a given software version, trace the req
 | F014 | A | 5 | The dose scale shall be displayed next to the image |
 | F015 | A | 5 | The patient name, plan name, and general plan information shall be displayed in a table for the selected plan |
 | F016 | A | 6 | After loading a plan the __DICOM Export__ button shall be enabled |
-| F017 | A | 6 | After pressing __DICOM Export__ ,if the user does not select a directory the resume without error |
+| F017 | A | 6 | After pressing __DICOM Export__,if the user does not select a directory the resume without error |
 | F018 | A | 6 | The application shall create CT, RTStruct, and Dose subfolders within the selected export directory |
 | F019 | A | 6 | The application shall export the CT image in DICOM format for the selected plan to the CT subdirectory |
 | F020 | A | 6 | The application shall export the structure set in DICOM RTSS format for the selected plan to the RTStruct subdirectory |
