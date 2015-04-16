@@ -111,4 +111,4 @@ To determine which requirements apply to a given software version, trace the req
 | ID | Case | Step | Requirement |
 |----|------|------|-------------|
 | D001 | A | 1 | Documentation shall be provided to describe how to install the application |
-| D001 | A | 2 | Documentation shall be provided to describe how to run the application |
+| D002 | A | 2 | Documentation shall be provided to describe how to run the application |
