@@ -52,30 +52,30 @@ To determine which requirements apply to a given software version, trace the req
 | F003 | A | 3 | If the user provides an invalid file, he/she shall be notified |
 | F004 | A | 4 | The application shall find all approved plans within the provided patient archive |
 | F005 | A | 7 | The application shall list the UID of all plans within the plan selection dropdown menu |
-| F005 | A | 4 | The application shall automatically load the first plan |
-| F006 | A | 7 | When the user selects a different plan, the new plan will be loaded |
-| F007 | A | 5 | The application shall parse and display the CT, structures, and dose for the selected plan |
-| F008 | A | 5 | The structures shall be displayed as line polygons in the color specified by the plan |
-| F009 | A | 5 | The CT shall be displayed with appropriate contrast to view relevant anatomy |
-| F010 | A | 5 | The dose shall be displayed as a transparent color wash over the CT |
-| F011 | A | 5 | The viewer shall be capable of viewing Transverse, Coronal, or Sagittal planes |
-| F012 | A | 5 | The user shall be able to adjust the dose transparency |
-| F013 | A | 5 | The user shall be able to adjust the plane |
-| F014 | A | 5 | The dose scale shall be displayed next to the image |
-| F015 | A | 5 | The patient name, plan name, and general plan information shall be displayed in a table for the selected plan |
-| F016 | A | 6 | After loading a plan the __DICOM Export__ button shall be enabled |
-| F017 | A | 6 | After pressing __DICOM Export__,if the user does not select a directory the resume without error |
-| F018 | A | 6 | The application shall create CT, RTStruct, and Dose subfolders within the selected export directory |
-| F019 | A | 6 | The application shall export the CT image in DICOM format for the selected plan to the CT subdirectory |
-| F020 | A | 6 | The application shall export the structure set in DICOM RTSS format for the selected plan to the RTStruct subdirectory |
-| F021 | A | 6 | The application shall export the Dose volume in DICOM format for the selected plan to the Dose subdirectory |
-| F022 | A | 6 | The DICOM CT shall be capable of being imported into MIM without error |
-| F023 | A | 6 | The DICOM RTStruct shall be capable of being imported into MIM without error |
-| F024 | A | 6 | The DICOM Dose shall be capable of being imported into MIM without error |
-| F025 | A | 6 | The DICOM RTStruct shall be linked to the CT via appropriate UID references |
-| F026 | A | 6 | The DICOM Dose shall be linked to the CT via appropriate UID references |
-| F027 | A | 6 | When registered in MIM to the DICOM CT, RTStruct, and Dose files exported from the TomoTherapy planning station for the same patient and plan, the datasets will appear identical to files exported from this application |
-| F028 | A | 6 | The DVHs generated in MIM from the files exported from this application will be identical to the DVHs generated from the TomoTherapy planning station datasets |
+| F006 | A | 4 | The application shall automatically load the first plan |
+| F007 | A | 7 | When the user selects a different plan, the new plan will be loaded |
+| F008 | A | 5 | The application shall parse and display the CT, structures, and dose for the selected plan |
+| F009 | A | 5 | The structures shall be displayed as line polygons in the color specified by the plan |
+| F010 | A | 5 | The CT shall be displayed with appropriate contrast to view relevant anatomy |
+| F011 | A | 5 | The dose shall be displayed as a transparent color wash over the CT |
+| F012 | A | 5 | The viewer shall be capable of viewing Transverse, Coronal, or Sagittal planes |
+| F013 | A | 5 | The user shall be able to adjust the dose transparency |
+| F014 | A | 5 | The user shall be able to adjust the plane |
+| F015 | A | 5 | The dose scale shall be displayed next to the image |
+| F016 | A | 5 | The patient name, plan name, and general plan information shall be displayed in a table for the selected plan |
+| F017 | A | 6 | After loading a plan the __DICOM Export__ button shall be enabled |
+| F018 | A | 6 | After pressing __DICOM Export__,if the user does not select a directory the resume without error |
+| F019 | A | 6 | The application shall create CT, RTStruct, and Dose subfolders within the selected export directory |
+| F020 | A | 6 | The application shall export the CT image in DICOM format for the selected plan to the CT subdirectory |
+| F021 | A | 6 | The application shall export the structure set in DICOM RTSS format for the selected plan to the RTStruct subdirectory |
+| F022 | A | 6 | The application shall export the Dose volume in DICOM format for the selected plan to the Dose subdirectory |
+| F023 | A | 6 | The DICOM CT shall be capable of being imported into MIM without error |
+| F024 | A | 6 | The DICOM RTStruct shall be capable of being imported into MIM without error |
+| F025 | A | 6 | The DICOM Dose shall be capable of being imported into MIM without error |
+| F026 | A | 6 | The DICOM RTStruct shall be linked to the CT via appropriate UID references |
+| F027 | A | 6 | The DICOM Dose shall be linked to the CT via appropriate UID references |
+| F028 | A | 6 | When registered in MIM to the DICOM CT, RTStruct, and Dose files exported from the TomoTherapy planning station for the same patient and plan, the datasets will appear identical to files exported from this application |
+| F029 | A | 6 | The DVHs generated in MIM from the files exported from this application will be identical to the DVHs generated from the TomoTherapy planning station datasets |
 
 ## Performance Requirements
 
