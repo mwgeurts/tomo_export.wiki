@@ -1,8 +1,11 @@
 The following tables list all DICOM header tags specified by the various DICOM files exported by this tool and the contents of the file.
 
+Note, new unique identifiers are created for the...
+
 ## Contents
 
 * [DICOM RT Dose Image](#dicom-rt-dose-image)
+
 
 ## DICOM RT Dose Image
 
