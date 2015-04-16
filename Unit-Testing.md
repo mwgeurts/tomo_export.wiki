@@ -27,9 +27,9 @@ Computation times are documented based on the following system configuration and
 | Frequency | 3500 MHz |
 | Number of Cores | 4 |
 | L2 Cache (per core) | 256 KB |
-| Memory | 15.28 GB (1.51 GB available) |
+| Memory | 14.26 GB (3.17 GB available) |
 | Graphics Card | GeForce GTX 780M |
-| Graphics Memory | 4096 MB (310 MB available) |
+| Graphics Memory | 4096 MB (924 MB available) |
 | CUDA Version | 3.0 |
 | MATLAB Version | R2014b |
 
@@ -37,21 +37,22 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
+| Patient Archive | ../test_data/DBv2/Anon_0007.xml |
 
 | ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.0.5 |
 |----|----|----|----|
 | 1 | Application Loads Successfully | Pass | Pass |
-| 2 | Application Load Time | 0.5 sec | 0.7 sec |
+| 2 | Application Load Time | 0.6 sec | 0.7 sec |
 | 3 | Code Analyzer Messages | 0 | 0 |
 | 4 | Cumulative Cyclomatic Complexity | 470 | 617 |
 | 5 | Browse Loads Data Successfully | Pass | Pass |
-| 6 | Browse Callback Load Time | 0.2 sec | 19.5 sec |
-| 7 | CT/Structure/Dose Viewer Functional |  |  |
+| 6 | Browse Callback Load Time | 0.2 sec | 23.1 sec |
+| 7 | CT/Structure/Dose Viewer Functional | Fail | Pass |
 | 8 | Plan Information Parsed Correctly | Fail | Pass |
 | 9 | DICOM Export Writes Files Successfully | Fail | Pass |
-| 10 | DICOM Export Write Time | 0.1 sec | 67.9 sec |
-| 11 | DICOM Files Import into MIM |  |  |
-| 12 | DICOM Files Identical to TPS |  |  |
+| 10 | DICOM Export Write Time | 0.1 sec | 79.6 sec |
+| 11 | DICOM Files Import into MIM | Fail | Pass |
+| 12 | DICOM Files Identical to TPS | Fail | Pass |
 | 13 | Plan Selection Menu Functions Correctly | Fail | Pass |
 | 14 | Documentation Exists | Pass | Pass |
 
@@ -60,21 +61,22 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
+| Patient Archive | ../test_data/DBv6/Anon_0002_patient.xml |
 
 | ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.0.5 |
 |----|----|----|----|
 | 1 | Application Loads Successfully | Pass | Pass |
-| 2 | Application Load Time | 0.5 sec | 0.6 sec |
+| 2 | Application Load Time | 0.6 sec | 0.6 sec |
 | 3 | Code Analyzer Messages | 0 | 0 |
 | 4 | Cumulative Cyclomatic Complexity | 470 | 617 |
 | 5 | Browse Loads Data Successfully | Fail | Pass |
-| 6 | Browse Callback Load Time | 0.3 sec | 33.8 sec |
-| 7 | CT/Structure/Dose Viewer Functional |  |  |
+| 6 | Browse Callback Load Time | 0.3 sec | 37.8 sec |
+| 7 | CT/Structure/Dose Viewer Functional |  | Pass |
 | 8 | Plan Information Parsed Correctly | Fail | Pass |
 | 9 | DICOM Export Writes Files Successfully | Fail | Pass |
-| 10 | DICOM Export Write Time | 0.1 sec | 135.7 sec |
-| 11 | DICOM Files Import into MIM |  |  |
-| 12 | DICOM Files Identical to TPS |  |  |
+| 10 | DICOM Export Write Time | 0.1 sec | 149.8 sec |
+| 11 | DICOM Files Import into MIM |  | Pass |
+| 12 | DICOM Files Identical to TPS |  | Pass |
 | 13 | Plan Selection Menu Functions Correctly | Fail | Pass |
 | 14 | Documentation Exists | Pass | Pass |
 
@@ -83,6 +85,7 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
+| Patient Archive | ../test_data/CoordinatedPlan/Anon_0001_patient.xml |
 
 | ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.0.5 |
 |----|----|----|----|
@@ -91,13 +94,13 @@ Computation times are documented based on the following system configuration and
 | 3 | Code Analyzer Messages | 0 | 0 |
 | 4 | Cumulative Cyclomatic Complexity | 470 | 617 |
 | 5 | Browse Loads Data Successfully | Pass | Pass |
-| 6 | Browse Callback Load Time | 36.8 sec | 663.0 sec |
-| 7 | CT/Structure/Dose Viewer Functional |  |  |
-| 8 | Plan Information Parsed Correctly | Fail | Pass |
+| 6 | Browse Callback Load Time | 37.2 sec | 41.0 sec |
+| 7 | CT/Structure/Dose Viewer Functional | Pass | Pass |
+| 8 | Plan Information Parsed Correctly | Pass | Pass |
 | 9 | DICOM Export Writes Files Successfully | Pass | Pass |
-| 10 | DICOM Export Write Time | 153.1 sec | 152.8 sec |
-| 11 | DICOM Files Import into MIM |  |  |
-| 12 | DICOM Files Identical to TPS |  |  |
+| 10 | DICOM Export Write Time | 148.8 sec | 149.3 sec |
+| 11 | DICOM Files Import into MIM | Pass | Pass |
+| 12 | DICOM Files Identical to TPS | Pass | Pass |
 | 13 | Plan Selection Menu Functions Correctly | Pass | Pass |
 | 14 | Documentation Exists | Pass | Pass |
 
@@ -106,21 +109,22 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
+| Patient Archive | ../test_data/EnhancedReportsFinal/Anon_0003_patient.xml |
 
 | ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.0.5 |
 |----|----|----|----|
 | 1 | Application Loads Successfully | Pass | Pass |
-| 2 | Application Load Time | 0.6 sec | 0.6 sec |
+| 2 | Application Load Time | 0.5 sec | 0.6 sec |
 | 3 | Code Analyzer Messages | 0 | 0 |
 | 4 | Cumulative Cyclomatic Complexity | 470 | 617 |
 | 5 | Browse Loads Data Successfully | Pass | Pass |
-| 6 | Browse Callback Load Time | 38.3 sec | 38.6 sec |
-| 7 | CT/Structure/Dose Viewer Functional |  |  |
-| 8 | Plan Information Parsed Correctly | Fail | Pass |
+| 6 | Browse Callback Load Time | 37.3 sec | 38.1 sec |
+| 7 | CT/Structure/Dose Viewer Functional | Pass | Pass |
+| 8 | Plan Information Parsed Correctly | Pass | Pass |
 | 9 | DICOM Export Writes Files Successfully | Pass | Pass |
-| 10 | DICOM Export Write Time | 154.6 sec | 155.6 sec |
-| 11 | DICOM Files Import into MIM |  |  |
-| 12 | DICOM Files Identical to TPS |  |  |
+| 10 | DICOM Export Write Time | 152.8 sec | 144.3 sec |
+| 11 | DICOM Files Import into MIM | Pass | Pass |
+| 12 | DICOM Files Identical to TPS | Pass | Pass |
 | 13 | Plan Selection Menu Functions Correctly | Pass | Pass |
 | 14 | Documentation Exists | Pass | Pass |
 
@@ -129,6 +133,7 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
+| Patient Archive | ../test_data/TPPlus1/Anon_0004_patient.xml |
 
 | ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.0.5 |
 |----|----|----|----|
@@ -137,13 +142,13 @@ Computation times are documented based on the following system configuration and
 | 3 | Code Analyzer Messages | 0 | 0 |
 | 4 | Cumulative Cyclomatic Complexity | 470 | 617 |
 | 5 | Browse Loads Data Successfully | Pass | Pass |
-| 6 | Browse Callback Load Time | 9.5 sec | 11.9 sec |
-| 7 | CT/Structure/Dose Viewer Functional |  |  |
-| 8 | Plan Information Parsed Correctly | Fail | Pass |
+| 6 | Browse Callback Load Time | 10.4 sec | 11.7 sec |
+| 7 | CT/Structure/Dose Viewer Functional |  Pass | Pass |
+| 8 | Plan Information Parsed Correctly | Pass | Pass |
 | 9 | DICOM Export Writes Files Successfully | Pass | Pass |
-| 10 | DICOM Export Write Time | 50.0 sec | 51.3 sec |
-| 11 | DICOM Files Import into MIM |  |  |
-| 12 | DICOM Files Identical to TPS |  |  |
+| 10 | DICOM Export Write Time | 53.8 sec | 55.1 sec |
+| 11 | DICOM Files Import into MIM | Pass | Pass |
+| 12 | DICOM Files Identical to TPS | Pass | Pass |
 | 13 | Plan Selection Menu Functions Correctly | Pass | Pass |
 | 14 | Documentation Exists | Pass | Pass |
 
@@ -152,21 +157,22 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
+| Patient Archive | ../test_data/TPPlus1 Direct/Anon_0005_patient.xml |
 
 | ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.0.5 |
 |----|----|----|----|
 | 1 | Application Loads Successfully | Pass | Pass |
-| 2 | Application Load Time | 0.5 sec | 0.6 sec |
+| 2 | Application Load Time | 0.7 sec | 0.5 sec |
 | 3 | Code Analyzer Messages | 0 | 0 |
 | 4 | Cumulative Cyclomatic Complexity | 470 | 617 |
 | 5 | Browse Loads Data Successfully | Fail | Pass |
-| 6 | Browse Callback Load Time | 1.9 sec | 3.2 sec |
-| 7 | CT/Structure/Dose Viewer Functional |  |  |
+| 6 | Browse Callback Load Time | 1.9 sec | 3.3 sec |
+| 7 | CT/Structure/Dose Viewer Functional | Fail | Pass |
 | 8 | Plan Information Parsed Correctly | Fail | Pass |
 | 9 | DICOM Export Writes Files Successfully | Fail | Pass |
-| 10 | DICOM Export Write Time | 0.1 sec | 13.5 sec |
-| 11 | DICOM Files Import into MIM |  |  |
-| 12 | DICOM Files Identical to TPS |  |  |
+| 10 | DICOM Export Write Time | 0.1 sec | 14.1 sec |
+| 11 | DICOM Files Import into MIM | Fail | Pass |
+| 12 | DICOM Files Identical to TPS | Fail | Pass |
 | 13 | Plan Selection Menu Functions Correctly | Fail | Pass |
 | 14 | Documentation Exists | Pass | Pass |
 
@@ -175,21 +181,22 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
+| Patient Archive | ../test_data/TPPlus1 FFP/Anon_0006_patient.xml |
 
 | ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.0.5 |
 |----|----|----|----|
 | 1 | Application Loads Successfully | Pass | Pass |
-| 2 | Application Load Time | 0.6 sec | 0.6 sec |
+| 2 | Application Load Time | 0.5 sec | 0.5 sec |
 | 3 | Code Analyzer Messages | 0 | 0 |
 | 4 | Cumulative Cyclomatic Complexity | 470 | 617 |
 | 5 | Browse Loads Data Successfully | Pass | Pass |
-| 6 | Browse Callback Load Time | 41.7 sec | 45.1 sec |
-| 7 | CT/Structure/Dose Viewer Functional |  |  |
-| 8 | Plan Information Parsed Correctly | Fail | Pass |
+| 6 | Browse Callback Load Time | 44.4 sec | 47.4 sec |
+| 7 | CT/Structure/Dose Viewer Functional | Pass | Pass |
+| 8 | Plan Information Parsed Correctly | Pass | Pass |
 | 9 | DICOM Export Writes Files Successfully | Pass | Pass |
-| 10 | DICOM Export Write Time | 177.2 sec | 178.6 sec |
-| 11 | DICOM Files Import into MIM |  |  |
-| 12 | DICOM Files Identical to TPS |  |  |
+| 10 | DICOM Export Write Time | 190.1 sec | 194.9 sec |
+| 11 | DICOM Files Import into MIM | Pass | Pass |
+| 12 | DICOM Files Identical to TPS | Pass | Pass |
 | 13 | Plan Selection Menu Functions Correctly | Fail | Fail |
 | 14 | Documentation Exists | Pass | Pass |
 
