@@ -25,7 +25,7 @@ Global configuration variables such as default path and initial image viewer set
 
 | Global&nbsp;Variable | Default&nbsp;Value | Description |
 |-----------------|---------------|-------------|
-| descriptionPrefix | TomoTherapy&nbsp;Plan:  | Prefix for series description tag in written DICOM files. This prefix will be appended with the plan name. |
+| description | TomoTherapy&nbsp;Plan  | Series description tag in written DICOM files. This study description will be the plan name. |
 | path | `userpath()` | The initial path to search when browsing for input files.  This path will automatically be set to the location of the most recent loaded file during application execution. |
 | tcsview | T | Default image orientation to display. Can be set to T (Transverse), C (Coronal), or S (Sagittal) |
 | alpha | 40% | Default dose transparency. |
@@ -41,4 +41,4 @@ Next, click __Browse__ next to _Select Patient Archive_.  A file selection windo
 
 Whenever the _Select Plan UID_ dropdown menu is changed, the tool will load the plan information, CT, structures, and dose for the selected plan.  The image viewer will display the plan and summary information will be displayed in the table.  
 
-After a plan is loaded, it may be exported to DICOM by clicking __Export DICOM__.  A directory selection window will appear; navigate to the directory you wish to save to and click __Open__.  The tool will create a folder in this directory with the patient name, a subdirectory for the plan name, and subdirectories within the plan named _CT_, _Dose_, and _RTStruct_.  The CT, Dose, and RTSS DICOM files will then be saved within these subdirectories, respectively.
+After a plan is loaded, it may be exported to DICOM by clicking __Export DICOM__.  A directory selection window will appear; navigate to the directory you wish to save to and click __Open__.  The tool will create a folder in this directory with the patient name, a subdirectory for the plan name, and subdirectories within the plan named _CT_, _Dose_, _RTPlan_, and _RTStruct_.  The CT, RT Dose, RT Plan, and RTSS DICOM files will then be saved within these subdirectories, respectively.
