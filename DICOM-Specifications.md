@@ -1,6 +1,6 @@
-The following tables list all DICOM header tags specified by the various DICOM files exported by this tool and the contents of the file.
+The following tables list header tags specified by the CT, RT Structure Set, RT Plan, and RT Dose Image DICOM files exported by this tool.  If the value is plan-specific, a brief description of how the value is derived is included.
 
-Note, new unique identifiers are created for the...
+Note, new unique identifiers are created for all SOP Instance UIDs, the Frame Of Reference UID, and Study/Series UIDs.  Thus, two exports of the same patient will result in DICOM files that are identical in application but unique in identification by the DICOM storage server.  Unique DICOM UIDs are computed using the MATLAB `dicomuid()` function.
 
 ## Contents
 
