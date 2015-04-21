@@ -366,7 +366,7 @@ Note, new unique identifiers are created for the...
 | 3004,000E | [DS] Dose Grid Scaling | Conversion of image value (uint16) to dose (Gy) |
 | 3004,0014 | [CS] Tissue Heterogeneity Correction | ROI_OVERRIDE |
 | 300C,0002 | [SQ] Referenced RT Plan Sequence | [see table below](#referenced-rt-plan-sequence) |
-| 300C,0060 | [SQ] Referenced Structure Set Sequence | [see table below](#referenced-structure-set-sequence) |
+| 300C,0060 | [SQ] Referenced Structure Set Sequence | [see table below](#referenced-structure-set-sequence-1) |
 | 7FE0,0010 | [OW] Pixel Data | 3D dose data, converted to uint16 |
 
 ### Referenced RT Plan Sequence
