@@ -1,11 +1,11 @@
-###General Information
+### General Information
 
 * [[Home]]
 * [[Installation and Use]]
 * [[Software Compatibility]]
 * [[Troubleshooting]]
 
-###For Developers
+### For Developers
 
 * [[DICOM Specifications]]
 * [[Requirements]]
