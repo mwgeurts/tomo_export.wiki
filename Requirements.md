@@ -90,21 +90,14 @@ To determine which requirements apply to a given software version, trace the req
 | ID | Case | Step | Requirement |
 |----|------|------|-------------|
 | C001 | A | 3 | The application shall run successfully on 64-bit Windows 7 |
-| C002 | A | 3 | The application shall run successfully on Windows 8 |
-| C003 | A | 3 | The application shall run successfully on the latest version of Mac OSX |
-| C004 | A | 3 | The application shall run successfully on Ubuntu 12 |
-| C005 | A | 3 | The application shall run successfully on Ubuntu 14 |
-| C006 | A | 3 | The application shall run successfully using MATLAB R2012a |
-| C007 | A | 3 | The application shall run successfully using MATLAB R2012b |
-| C008 | A | 3 | The application shall run successfully using MATLAB R2013a |
-| C009 | A | 3 | The application shall run successfully using MATLAB R2013b |
-| C010 | A | 3 | The application shall run successfully using MATLAB R2014a |
-| C011 | A | 3 | The application shall run successfully using MATLAB R2014b |
-| C012 | A | 5 | The application shall be capable of loading DatabaseVersion 2 patient archives |
-| C013 | A | 5 | The application shall be capable of loading DatabaseVersion 6 patient archives |
-| C014 | A | 5 | The application shall be capable of loading CoordinatedPlan patient archives |
-| C015 | A | 5 | The application shall be capable of loading EnhancedReportsFinal patient archives |
-| C016 | A | 5 | The application shall be capable of loading TPPlus1 patient archives |
+| C002 | A | 3 | The application shall run successfully on the latest version of Mac OSX |
+| C003 | A | 3 | The application shall run successfully using MATLAB R2016b |
+| C004 | A | 3 | The application shall run successfully using MATLAB R2017b |
+| C005 | A | 5 | The application shall be capable of loading DatabaseVersion 2 patient archives |
+| C006 | A | 5 | The application shall be capable of loading DatabaseVersion 6 patient archives |
+| C007 | A | 5 | The application shall be capable of loading CoordinatedPlan patient archives |
+| C008 | A | 5 | The application shall be capable of loading EnhancedReportsFinal patient archives |
+| C009 | A | 5 | The application shall be capable of loading TPPlus1 patient archives |
 
 ## Documentation Requirements
 
