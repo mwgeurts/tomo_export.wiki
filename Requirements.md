@@ -84,6 +84,8 @@ To determine which requirements apply to a given software version, trace the req
 | P001 | A | 3 | The application shall load in less than 2 seconds on modern hardware |
 | P002 | A | 5 | The application shall load a patient archive in less than 60 seconds on modern hardware |
 | P003 | A | 2 | The application shall generate DICOM files in less than 200 seconds on modern hardware |
+| P004 | A | 3 | The code should not contain any Code Analyzer messages |
+| P005 | A | 3 | The cumulative cyclomatic complexity should be less than 1000 |
 
 ## Compatibility Requirements
 
