@@ -8,13 +8,13 @@ The following sections describe the file formats, MATLAB releases and toolboxes,
 
 ## Patient Archives
 
-| Database Version | v.1.0 | v1.0.5 | v1.1.0 | v1.2.0 | v1.2.2 |
-|------------------|-------|--------|--------|--------|--------|
-| 2 | Not Supported | Validated | Validated | Validated | Validated |
-| 6 | Not Supported | Validated | Validated | Validated | Validated |
-| CoordinatedPlan | Validated | Validated | Validated | Validated | Validated |
-| EnhancedReportsFinal | Validated | Validated | Validated | Validated | Validated |
-| TPPlus1 | Validated | Validated | Validated | Validated | Validated |
+| Database Version | v.1.0 | v1.0.5 | v1.1.0 | v1.2.0 | v1.2.2 | v1.3.0
+|------------------|-------|--------|--------|--------|--------|--------|
+| 2 | Not Supported | Validated | Validated | Validated | Validated | |
+| 6 | Not Supported | Validated | Validated | Validated | Validated | |
+| CoordinatedPlan | Validated | Validated | Validated | Validated | Validated | |
+| EnhancedReportsFinal | Validated | Validated | Validated | Validated | Validated | |
+| TPPlus1 | Validated | Validated | Validated | Validated | Validated | Validated |
 
 ## MATLAB Toolboxes
 
@@ -25,9 +25,10 @@ The following sections describe the file formats, MATLAB releases and toolboxes,
 
 ## Operating Systems and MATLAB Releases
 
-| MATLAB | OSX 10.12 | OSX 10.10 | Windows 8 | Windows 7 | Ubuntu 14 | Ubuntu 12 |
-|--------|-----------|-----------|-----------|-----------|-----------|-----------|
-| R2017a | Validated |  |  | Validated |  |  |
-| R2016b | Validated |  |  |  |  |  |
-| R2015a |  | Validated |  |  |  |  |
-| R2014b |  | Validated |  |  |  |  |
+| MATLAB | OSX 10.12 | OSX 10.10 | Windows 11 | Windows 8 | Windows 7 | Ubuntu 14 | Ubuntu 12 |
+|--------|-----------|-----------|------------|-----------|-----------|-----------|-----------|
+| R2026a |  |  | Validated  |  |  |  |
+| R2017a | Validated |  |  |  | Validated |  |  |
+| R2016b | Validated |  |  |  |  |  |  |
+| R2015a |  | Validated |  |  |  |  |  |
+| R2014b |  | Validated |  |  |  |  |  |
