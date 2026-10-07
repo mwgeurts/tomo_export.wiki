@@ -9,7 +9,7 @@ The following sections provide instructions on installing, configuring, and runn
 
 ## Installation
 
-To install the most recent release of this application using MATLAB apps, download [TomoTherapy Patient Archive DICOM Export.mlappinstall](https://github.com/mwgeurts/tomo_export/archive/master.zip) from this repository, then open MATLAB, select the __Apps__ tab, and click __Install App__.  In the Install App dialog box, browse to the downloaded file and then click __Open__.  Finally, in the App Installer dialog box click __Install__ or __Reinstall__.  If using git, execute the following command.
+To install the most recent release of this application using git, execute the following command.
 
 ```
 git clone --recursive https://github.com/mwgeurts/tomo_export
@@ -33,7 +33,7 @@ Global configuration variables such as default path and initial image viewer set
 
 ## Application Use
 
-To launch the TomoTherapy Patient Archive DICOM Export Tool, open MATLAB and select the tool from the Apps menu or navigate to the installed directory and execute `TomoExport`.  The tool will launch a graphical user interface as shown below:
+To launch the TomoTherapy Patient Archive DICOM Export Tool, open MATLAB, navigate to the installed directory, and execute `TomoExport`.  The tool will launch a graphical user interface as shown below:
 
 ![](https://github.com/mwgeurts/tomo_export/blob/master/gui.png)
 
